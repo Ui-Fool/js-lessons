@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation</title>
+  </head>
+  <body>
+    <h1>Create Account</h1>
+
+    <form id="signupForm" novalidate>
+      <label for="username">Username:</label>
+      <input type="text" id="username" placeholder="Enter username" />
+      <small id="usernameError"></small>
+
+      <br /><br />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter email" />
+      <small id="emailError"></small>
+
+      <br /><br />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" placeholder="Enter password" />
+      <small id="passwordError"></small>
+
+      <br /><br />
+
+      <label for="confirmPassword">Confirm Password:</label>
+      <input
+        type="password"
+        id="confirmPassword"
+        placeholder="Confirm password"
+      />
+      <small id="confirmPasswordError"></small>
+
+      <br /><br />
+
+      <button type="submit">Create Account</button>
+    </form>
+
+    <h3 id="result"></h3>
+
+    <script src="script.js"></script>
+  </body>
+</html>
